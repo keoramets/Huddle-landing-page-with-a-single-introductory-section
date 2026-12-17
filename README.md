@@ -4,7 +4,7 @@
 
 A responsive landing page pairing a product illustration with a short introduction and registration prompt.
 
-[![Huddle landing page homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/Huddle-landing-page-with-a-single-introductory-section.jpg)](https://keoramets.github.io/Huddle-landing-page-with-a-single-introductory-section/)
+[![Huddle landing page homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/Huddle-landing-page-with-a-single-introductory-section.jpg)](https://keoramets.github.io/Huddle-landing-page-with-a-single-introductory-section/)
 
 ## Try it
 
